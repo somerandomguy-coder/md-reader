@@ -32,3 +32,7 @@ is the only thing the reader ever writes to a document. Click a path that exists
 - Load images from outside its own folder and your home folder, or huge ones.
 
 The rules are in `src/policy.rs`, the rendering in `src/render.rs`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

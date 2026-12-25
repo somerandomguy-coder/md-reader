@@ -3,6 +3,8 @@ name = "md-reader"
 version = "0.1.0"
 edition = "2021"
 description = "A small, safe, native Markdown reader for GNOME"
+license = "MIT"
+repository = "https://github.com/somerandomguy-coder/md-reader"
 
 [features]
 # Development only: render the window to a PNG and quit (see src/shot.rs).
