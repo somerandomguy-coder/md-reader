@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Markdown Reader
+Comment=Read Markdown files
+Exec=md-reader %F
+Icon=local.mdreader.MdReader
+Terminal=false
+Categories=Utility;Viewer;GTK;GNOME;
+MimeType=text/markdown;text/x-markdown;
+Keywords=markdown;md;reader;viewer;
+StartupNotify=true
